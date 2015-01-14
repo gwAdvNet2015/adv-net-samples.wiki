@@ -6,9 +6,7 @@ For now, all Issues will be in the Adv-net-samples repository [Issue Tracker](ht
 Take a look through the issue list and see what interests you!
 
 ## Claiming an Issue
-Once you find an issue that you want to solve, verify that it is not yet Assigned to anyone (on the main list it will show a user's icon under Asignee).  Then you can 'Assign Yourself' to the issue by clicking the button on the right side of the issue's description page.
-
-**Once an Issue has been assigned to a user, you should not try to re-assign it to yourself!**
+Once you find an issue that you want to solve, verify that it is not yet Assigned to anyone (on the main list it will show a user's icon under Asignee) and that no one else has posted a comment to claim the issue.  If it has not been claimed, then post an issue saying that you want to work on it.  If you are part of a team, tag the members of your team by using the @ sign and their usernames.  If you are the first to claim the issue, you can start working on it. Sometime later I will officially assign you under the issue.
 
 **When you claim an issue, you should do your best to try to fully solve it within the next 24-48 hours!**  For larger issues it may take more time than that, but you should try to add comments to the Issue as you work so that we know you are actively trying to solve the problem.
 
