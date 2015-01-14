@@ -10,7 +10,9 @@ Once you find an issue that you want to solve, verify that it is not yet Assigne
 
 **Once an Issue has been assigned to a user, you should not try to re-assign it to yourself!**
 
-**When you claim an issue, you should do your best to try to fully solve it within the next 24-48 hours!**  If issues are assigned to someone, but they don't seem to be making progress, I may re-assign the task to someone else.
+**When you claim an issue, you should do your best to try to fully solve it within the next 24-48 hours!**  For larger issues it may take more time than that, but you should try to add comments to the Issue as you work so that we know you are actively trying to solve the problem.
+
+If issues are assigned to someone, but they don't seem to be making progress, I may re-assign the task to someone else.
 
 ## Writing your Code 
 You should write the code that solves the issue into **your fork of the repository**.  You can commit and push that repository to your account however you like without affecting our main repo.  
