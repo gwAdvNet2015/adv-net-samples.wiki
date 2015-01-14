@@ -7,6 +7,10 @@ This course will investigate two emerging network technologies, Software Defined
 ### Week 1: Networking Overview
 In class we covered what networks are composed of and how we use abstraction layers to make networking more manageable. We reverse-engineered the HTTP protocol by studying packets in `tcpdump`, and we used `telnet` as a web browser.
 
+Slides and Reference Material:
+  * [Lecture 1: Networks Overview](slides/lec-1-net-overview.pdf)
+  * [Beej's Guide to Network Programming](http://beej.us/guide/bgnet/output/html/multipage/index.html)
+
 Homework:
   * Be sure that timwood@gwu.edu has your github username and has added you as a member of the gwAdvNet2015 organization.
   * Read the [GW CloudLab Style Guide](https://github.com/gwAdvNet2015/adv-net-samples/blob/master/styleguide.md), and plan to follow it for all code you write.
