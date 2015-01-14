@@ -11,3 +11,7 @@ Homework:
   * Be sure that timwood@gwu.edu has your github username and has added you as a member of the gwAdvNet2015 organization.
   * Read about how to [Solve Issues](Solving-Issues)! Then claim and solve at least two issue in the adv-net-samples [Issue Tracker](https://github.com/gwAdvNet2015/adv-net-samples/issues). You may do this individually or in a team of up to three people. **Due: Monday 1/19 at 11:59PM**
   * Another larger individual homework will be posted here shortly.  Stay tuned! **Due: Wednesday 1/21 at 11:59PM**
+
+### Week 2: No class because of MLK Day
+
+### Week 3: GENI Tutorial
