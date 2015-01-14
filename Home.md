@@ -9,6 +9,7 @@ In class we covered what networks are composed of and how we use abstraction lay
 
 Homework:
   * Be sure that timwood@gwu.edu has your github username and has added you as a member of the gwAdvNet2015 organization.
+  * Read the [GW CloudLab Style Guide](https://github.com/gwAdvNet2015/adv-net-samples/blob/master/styleguide.md), and plan to follow it for all code you write.
   * Read about how to [Solve Issues](Solving-Issues)! Then claim and solve at least two issue in the adv-net-samples [Issue Tracker](https://github.com/gwAdvNet2015/adv-net-samples/issues). You may do this individually or in a team of up to three people. If solving in a group, be sure to tag all students who helped with the @ sign in a comment on the issue. **Due: Monday 1/19 at 11:59PM**
   * Another larger individual homework will be posted here shortly.  Stay tuned! **Due: Wednesday 1/21 at 11:59PM**
 
