@@ -28,3 +28,6 @@ You also should add a comment to the original issue at this point to explain tha
 
 ## Getting Approval
 If your code looks good, then Tim will approve your pull request and merge your changes with the main repository! Congrats, you just made the world a (very slightly) better place through coding!
+
+## Updating Your Repository
+Keep in mind that the main repository will be constantly being updated by other students. As a result, your fork of the repo will lag behind over time.  To be sure that you have the latest code, you will need to use the web interface to pull from the main repository, or run `git pull upstream master` (assuming you setup the `upstream` remote properly as listed in the slides from Week 1).  You should always do this before starting to code, as well as after you see the main repository updated!
