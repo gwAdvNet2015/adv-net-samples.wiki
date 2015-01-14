@@ -19,6 +19,8 @@ You should write the code that solves the issue into **your fork of the reposito
 
 Your code **must follow the [GW CloudLab Style Guide](https://github.com/gwAdvNet2015/adv-net-samples/blob/master/styleguide.md)** (which is a close match to Gabe Parmer's Composite OS Style Guide).  Be sure to read the guide and follow its formatting and naming conventions.
 
+As you are coding, feel free to post comments to the Issue describing any problems or asking for suggestions. The best way is to commit and push code to your repo, and then put a link to the part of the code you are having trouble with in a comment.  The instructor or other students will try to help you out!
+
 ## Making a Pull Request
 Once you are happy with the code you have written to solve the Issue, you should push it to your repository and then use the github web interface to make a Pull Request.  You do this from **your fork of the repository**, and it will make a request to send your modified files into the main version of the repo.  In the comment for your pull request, you should explain what you have done and mention the issue you are solving--reference the number by using the # (pound) sign and the number of the issue.
 
