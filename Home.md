@@ -2,10 +2,12 @@
 
 This course will investigate two emerging network technologies, Software Defined Networking (SDN) and Network Function Virtualization (NFV), that are causing significant changes in how networks are built and managed. The course will be hands-on and project-intensive: a substantial portion of the class meetings will be dedicated to group work developing new applications to run within the network. Students will learn how to write software that inspects network traffic, controls how packets are routed, and manipulates packet data. Lectures will cover topics such as network protocols, traffic management algorithms, virtualization platforms, and achieving scalability on multi-core servers.
 
+***
+
 ### Week 1: Networking Overview
 In class we covered what networks are composed of and how we use abstraction layers to make networking more manageable. We reverse-engineered the HTTP protocol by studying packets in `tcpdump`, and we used `telnet` as a web browser.
 
 Homework:
   * Be sure that timwood@gwu.edu has your github username and has added you as a member of the gwAdvNet2015 organization.
   * Read about how to [Solve Issues](Solving-Issues)! Then claim and solve at least two issue in the adv-net-samples [Issue Tracker](https://github.com/gwAdvNet2015/adv-net-samples/issues). You may do this individually or in a team of up to three people. **Due: Monday 1/19 at 11:59PM**
-  * Another larger individual homework will be posted here shortly.  Stay tuned!
+  * Another larger individual homework will be posted here shortly.  Stay tuned! **Due: Wednesday 1/21 at 11:59PM**
