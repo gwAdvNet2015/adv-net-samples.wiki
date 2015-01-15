@@ -10,6 +10,7 @@ In class we covered what networks are composed of and how we use abstraction lay
 Slides and Reference Material:
   * [Lecture 1: Networks Overview](slides/lec-1-net-overview.pdf)
   * [Beej's Guide to Network Programming](http://beej.us/guide/bgnet/output/html/multipage/index.html)
+  * [My Quick Git Guide](http://faculty.cs.gwu.edu/~timwood/wiki/doku.php/learn:git)
 
 Homework:
   * Be sure that timwood@gwu.edu has your github username and has added you as a member of the gwAdvNet2015 organization.
