@@ -24,6 +24,8 @@ Once you are happy with the code you have written to solve the Issue, you should
 
 You also should add a comment to the original issue at this point to explain that you have solved it and make any notes that you think might be helpful to others (e.g., how to build and run the code if you have added new files).
 
+**Read about how to make a good [Pull Request here](Pull-Requests).**
+
 ## Getting Approval
 If your code looks good, then Tim will approve your pull request and merge your changes with the main repository! Congrats, you just made the world a (very slightly) better place through coding!
 
