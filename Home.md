@@ -27,10 +27,10 @@ Homework:
 ## Week 2: No class because of MLK Day (1/19/15)
 Check your github account for a new repository with a name like `USERNAME-hw`.  This is where you will commit the files for your non-team based homework.  The first assignment has been posted and is **due Sunday 1/25!**
 
-## Week 3: GENI Tutorial
+## Week 3: GENI Tutorial (1/26/15)
 We learned the basics of the Global Environment for Network Innovations (GENI), a platform for experimenting with networks and servers.
 
-## Week 4: Packets and the OS
+## Week 4: Packets and the OS (2/2/15)
 We discussed the IP, TCP, and UDP protocols to understand how abstraction layers can help support a diverse range of network applications. We learned to use `ltrace` and `strace` to observe what a program is doing, and dug deeper into how a packet traverses the operating system's network stack.
 
 Slides and Reference Material:
