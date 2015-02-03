@@ -8,7 +8,7 @@ George Washington University
 
 ***
 
-### Week 1: Networking Overview (1/12/15)
+## Week 1: Networking Overview (1/12/15)
 In class we covered what networks are composed of and how we use abstraction layers to make networking more manageable. We reverse-engineered the HTTP protocol by studying packets in `tcpdump`, and we used `telnet` as a web browser.
 
 Slides and Reference Material:
@@ -24,10 +24,10 @@ Homework:
     * **PR must be resolved by Thursday 1/22 at 11:59PM**
 
 
-### Week 2: No class because of MLK Day (1/19/15)
+## Week 2: No class because of MLK Day (1/19/15)
 Check your github account for a new repository with a name like `USERNAME-hw`.  This is where you will commit the files for your non-team based homework.  The first assignment has been posted and is **due Sunday 1/25!**
 
-### Week 3: GENI Tutorial
+## Week 3: GENI Tutorial
 We learned the basics of the Global Environment for Network Innovations (GENI), a platform for experimenting with networks and servers.
 
 ## Week 4: Packets and the OS
