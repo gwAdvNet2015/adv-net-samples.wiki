@@ -43,4 +43,9 @@ Slides and Reference Material:
   * [Lecture 4: Network + OS](slides/lec-4-network-os.pdf)
 
 Homework
-  * Will be announced shortly
+  * Individually, or in groups of up to 3 students, solve issues in this repository's [Issue Tracker](https://github.com/gwAdvNet2015/adv-net-samples/issues).
+  * Each group must finish at least one non-bug issue.  If an issue is tagged as a bug and it refers to a piece of code you wrote previously, then you should fix it.
+  * Teams with 2 or 3 people should try to solve at least two different issues. Each team must solve at least one non-bug issue.
+  * Claim an issue by posting a comment listing all team members. 
+  * You must submit a preliminary Pull Request by **Sunday 2/8** with your solution.  It is OK if you haven't finished solving a hard issue by then, but you should at least create a PR that shows the code you have written thus far.
+
