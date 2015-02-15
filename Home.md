@@ -49,3 +49,12 @@ Homework
   * Claim an issue by posting a comment listing all team members. 
   * You must submit a preliminary Pull Request by **Sunday 2/8** with your solution.  It is OK if you haven't finished solving a hard issue by then, but you should at least create a PR that shows the code you have written thus far.
 
+## Week 5: Work Time (2/9/15)
+Students discussed project ideas for the GENI competition and worked on writing code related to data structures, packet sniffers, and multi-threading.
+
+## Week 6: No Class (2/16/15)
+Use this time to continue working on Issues in the sample code repository and to plan and develop your GENI project.
+
+Homework:
+  * GENI Project Description - a one page writeup describing your GENI-related project.  **Due Wednesday 2/18**.
+  * Solve Issues - **Due Sunday 2/22**.  Create your Pull Request early in case you need to make modifications. Also, be sure to update your repo with the main master so you get everyone else's updates.
