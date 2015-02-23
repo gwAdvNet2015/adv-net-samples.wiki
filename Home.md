@@ -60,4 +60,6 @@ Homework:
   * Solve Issues - **Due Sunday 2/22**.  Create your Pull Request early in case you need to make modifications. Also, be sure to update your repo with the main master so you get everyone else's updates.
 
 ## Week 7: Software Defined Networking (2/23/15)
-Details coming soon...
+
+Slides and Reference Material:
+  * [Lecture 7: SDNs](slides/lec-7-sdn.pdf)
