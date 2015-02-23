@@ -53,8 +53,11 @@ Homework
 Students discussed project ideas for the GENI competition and worked on writing code related to data structures, packet sniffers, and multi-threading.
 
 ## Week 6: No Class (2/16/15)
-Use this time to continue working on Issues in the sample code repository and to plan and develop your GENI project.
+Students used this time to continue working on Issues in the sample code repository and to plan and develop their GENI project.
 
 Homework:
   * GENI Project Description - a one page writeup describing your GENI-related project.  **Due Wednesday 2/18**.
   * Solve Issues - **Due Sunday 2/22**.  Create your Pull Request early in case you need to make modifications. Also, be sure to update your repo with the main master so you get everyone else's updates.
+
+## Week 7: Software Defined Networking (2/23/15)
+Details coming soon...
