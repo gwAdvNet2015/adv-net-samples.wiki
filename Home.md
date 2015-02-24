@@ -68,3 +68,7 @@ Slides and Reference Material:
   * [OpenFlow Tutorial Using POX](http://archive.openflow.org/wk/index.php/OpenFlow_Tutorial#Controller_Choice:_POX_.28Python.29)
   * [Open vSwitch](http://openvswitch.org/)
   * If someone finds a good OVS tutorial or list of useful commands, let me know and I will add it.
+
+Homework:
+  * Work on your GENI projects!
+  * SDN related issues have been posted to github, but these will not be due until after the GENI deadline.  However, you may want to look through them for some ideas of what SDNs can do.
