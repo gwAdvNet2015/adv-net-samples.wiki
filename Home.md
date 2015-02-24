@@ -60,6 +60,11 @@ Homework:
   * Solve Issues - **Due Sunday 2/22**.  Create your Pull Request early in case you need to make modifications. Also, be sure to update your repo with the main master so you get everyone else's updates.
 
 ## Week 7: Software Defined Networking (2/23/15)
+We (finally!) learned about software defined networking.  We discussed how networks such as the telephone network and the Internet send both control messages and data, and what the benefits and drawbacks are of centralized and distributed control.  We then used GENI to learn about Open vSwitch and the POX SDN controller.  Students saw how hosts use ARP to determine the mapping between a MAC and an IP address, and how a switch can learn which ports are connected to which MAC addresses.  We wrote a simple POX SDN control module that could either direct individual packets or could establish flow rules to be installed on the switch.
 
 Slides and Reference Material:
   * [Lecture 7: SDNs](slides/lec-7-sdn.pdf)
+  * [POX SDN Controller](http://www.noxrepo.org/pox/about-pox/)
+  * [OpenFlow Tutorial Using POX](http://archive.openflow.org/wk/index.php/OpenFlow_Tutorial#Controller_Choice:_POX_.28Python.29)
+  * [Open vSwitch](http://openvswitch.org/)
+  * If someone finds a good OVS tutorial or list of useful commands, let me know and I will add it.
