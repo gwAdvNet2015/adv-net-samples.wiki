@@ -72,3 +72,6 @@ Slides and Reference Material:
 Homework:
   * Work on your GENI projects!
   * SDN related issues have been posted to github, but these will not be due until after the GENI deadline.  However, you may want to look through them for some ideas of what SDNs can do.
+
+## Week 8: No Class (3/2/15)
+Students used this time to work on their GENI projects.
