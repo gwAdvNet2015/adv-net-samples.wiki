@@ -52,7 +52,7 @@ Homework
 ## Week 5: Work Time (2/9/15)
 Students discussed project ideas for the GENI competition and worked on writing code related to data structures, packet sniffers, and multi-threading.
 
-## Week 6: No Class (2/16/15)
+## Week 6: Work Time (2/16/15)
 Students used this time to continue working on Issues in the sample code repository and to plan and develop their GENI project.
 
 Homework:
@@ -73,5 +73,10 @@ Homework:
   * Work on your GENI projects!
   * SDN related issues have been posted to github, but these will not be due until after the GENI deadline.  However, you may want to look through them for some ideas of what SDNs can do.
 
-## Week 8: No Class (3/2/15)
+## Week 8: Work Time (3/2/15)
 Students used this time to work on their GENI projects.
+
+## Week 9: Spring Break? (3/9/15)
+Students spent their spring breaks working on GENI! Fun!
+
+## Week 10: Network Layers (3/16/15)
