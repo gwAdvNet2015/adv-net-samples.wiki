@@ -80,3 +80,10 @@ Students used this time to work on their GENI projects.
 Students spent their spring breaks working on GENI! Fun!
 
 ## Week 10: Network Layers (3/16/15)
+We discussed how Networks use layers and how those come together. First we considered two directly connected hosts that can communicate at the PHY layer and gradually built up to a complex WAN environment with applications speaking over TCP.  Next we considered how those different protocol layers turn into the data that makes up a packet, and how the OS and application access and process this data.
+
+Slides and Reference Material:
+  * [Lecture 10: Layers](slides/lec-10-layers.pdf)
+
+## Week 11: Work Time (3/23/15)
+Come prepared to work on your Issues!
