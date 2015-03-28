@@ -93,8 +93,8 @@ Several students from our class submitted projects to a [competition at the 22nd
 
 **First Place:** Ph.D. students Grace Liu and Yuxin Ren (_Real Time Software Defined Network Monitoring_)
 
-**Second Place:** Sophomores Neel Shah, Eric Armbrust, Phil Lopreiato and graduate student Wei Zhang (_Load Balancing and Dynamic Topology Modification_)
+**Second Place:** Sophomores Neel Shah, Eric Armbrust, Phil Lopreiato and Ph.D. student Wei Zhang (_Load Balancing and Dynamic Topology Modification_)
 
-**Third Place:** Seniors Katherine Stasaski and Lucas Chaufournier and graduate student Joel Klein (_PacketMapIt_)
+**Third Place:** Seniors Katherine Stasaski and Lucas Chaufournier and M.S. student Joel Klein (_PacketMapIt_)
 
 ## Week 12: (3/30/15)
