@@ -88,4 +88,13 @@ Slides and Reference Material:
 ## Week 11: Work Time (3/23/15)
 Students used this time to work on our sample code repository, developing POX SDN controller applications, fixing bugs in our socket examples, etc.
 
+#### GENI Competition
+Several students from our class submitted projects to a [competition at the 22nd GENI Engineering Conference](https://it.gwu.edu/enter-22nd-geni-engineering-conference-competition), hosted at GWU March 23-26th.  The competition was sponsored by Cisco and featured $10,000 worth of prizes.  Our class swept the top three places!
+
+**First Place:** Ph.D. students Grace Liu and Yuxin Ren (_Real Time Software Defined Network Monitoring_)
+
+**Second Place:** Sophomores Neel Shah, Eric Armbrust, Phil Lopreiato and graduate student Wei Zhang (_Load Balancing and Dynamic Topology Modification_)
+
+**Third Place:** Seniors Katherine Stasaski and Lucas Chaufournier and graduate student Joel Klein (_PacketMapIt_)
+
 ## Week 12: (3/30/15)
