@@ -1,6 +1,6 @@
 *Welcome to CSCI 6907.11 Special Topics: Advanced Network Systems Programming!*
 
-This course will investigate two emerging network technologies, Software Defined Networking (SDN) and Network Function Virtualization (NFV), that are causing significant changes in how networks are built and managed. The course will be hands-on and project-intensive: a substantial portion of the class meetings will be dedicated to group work developing new applications to run within the network. Students will learn how to write software that inspects network traffic, controls how packets are routed, and manipulates packet data. Lectures will cover topics such as network protocols, traffic management algorithms, virtualization platforms, and achieving scalability on multi-core servers.
+This course will investigate two emerging network technologies, Software Defined Networking (SDN) and Network Function Virtualization (NFV), that are causing significant changes in how networks are built and managed. The course will be hands-on and project-intensive: a substantial portion of the class meetings will be dedicated to group work developing new applications to run within the network. Students will learn how to write software that inspects network traffic, controls how packets are routed, and manipulates packet data. Lectures will cover topics such as network protocols, traffic management algorithms, virtualization platforms, and achieving scalability on multi-core servers. 
 
 **[Timothy Wood](http://faculty.cs.gwu.edu/~timwood/)**   
 Computer Science Department     
@@ -80,3 +80,21 @@ Students used this time to work on their GENI projects.
 Students spent their spring breaks working on GENI! Fun!
 
 ## Week 10: Network Layers (3/16/15)
+We discussed how Networks use layers and how those come together. First we considered two directly connected hosts that can communicate at the PHY layer and gradually built up to a complex WAN environment with applications speaking over TCP.  Next we considered how those different protocol layers turn into the data that makes up a packet, and how the OS and application access and process this data.
+
+Slides and Reference Material:
+  * [Lecture 10: Layers](slides/lec-10-layers.pdf)
+
+## Week 11: Work Time (3/23/15)
+Students used this time to work on our sample code repository, developing POX SDN controller applications, fixing bugs in our socket examples, etc.
+
+#### GENI Competition
+Several students from our class submitted projects to a [competition at the 22nd GENI Engineering Conference](https://it.gwu.edu/enter-22nd-geni-engineering-conference-competition), hosted at GWU March 23-26th.  The competition was sponsored by Cisco and featured $10,000 worth of prizes.  Our class swept the top three places!
+
+**First Place:** Ph.D. students Grace Liu and Yuxin Ren (_Real Time Software Defined Network Monitoring_)
+
+**Second Place:** Sophomores Neel Shah, Eric Armbrust, Phil Lopreiato and Ph.D. student Wei Zhang (_Load Balancing and Dynamic Topology Modification_)
+
+**Third Place:** Seniors Katherine Stasaski and Lucas Chaufournier and M.S. student Joel Klein (_PacketMapIt_)
+
+## Week 12: (3/30/15)
