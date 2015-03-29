@@ -97,4 +97,10 @@ Several students from our class submitted projects to a [competition at the 22nd
 
 **Third Place:** Seniors Katherine Stasaski and Lucas Chaufournier and M.S. student Joel Klein (_PacketMapIt_)
 
-## Week 12: (3/30/15)
+## Week 12: Network Programming Paradigms (3/30/15)
+We talked about several different programming paradigms commonly used in networking--multi-threaded servers, non-blocking I/O, and event driven programming.  Students wrote socket programs that demonstrated how to use advanced programming techniques like `pthreads` and `select`.
+
+Slides and Reference Material:
+  * [Lecture 12: Network Programming Paradigms](slides/lec-12-paradigms.pdf)
+  * [This week's source code](https://github.com/gwAdvNet2015/lec-12-code)
+  * [Beej on Advanced I/O Topics](http://beej.us/guide/bgnet/output/html/multipage/advanced.html)
