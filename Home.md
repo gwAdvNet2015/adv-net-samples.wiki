@@ -109,4 +109,6 @@ Slides and Reference Material:
 This class gave students a chance to demonstrate all that they had learned about sockets, communication protocols, multi-threading, and data structures. The class split into small teams that worked on different features for a Key-Value store similar to memcached. We followed a Scrum agile development cycle in class, dividing up the planned features and interating on their development.
 
 Slides and Reference Material:¬
-104   * [Lecture 13: GW Key-Value Store](slides/lec-13-gwkv.pdf)¬
+  * [Lecture 13: GW Key-Value Store](slides/lec-13-gwkv.pdf)
+  * [GW KV repo](https://github.com/gwAdvNet2015/gw-kv-store)
+
