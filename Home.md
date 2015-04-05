@@ -104,3 +104,9 @@ Slides and Reference Material:
   * [Lecture 12: Network Programming Paradigms](slides/lec-12-paradigms.pdf)
   * [This week's source code](https://github.com/gwAdvNet2015/lec-12-code)
   * [Beej on Advanced I/O Topics](http://beej.us/guide/bgnet/output/html/multipage/advanced.html)
+
+## Week 13: In-Class Hackathon: GW-KV (4/6/15)
+This class gave students a chance to demonstrate all that they had learned about sockets, communication protocols, multi-threading, and data structures. The class split into small teams that worked on different features for a Key-Value store similar to memcached. We followed a Scrum agile development cycle in class, dividing up the planned features and interating on their development.
+
+Slides and Reference Material:¬
+104   * [Lecture 13: GW Key-Value Store](slides/lec-13-gwkv.pdf)¬
