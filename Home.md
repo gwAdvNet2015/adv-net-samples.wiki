@@ -106,9 +106,14 @@ Slides and Reference Material:
   * [Beej on Advanced I/O Topics](http://beej.us/guide/bgnet/output/html/multipage/advanced.html)
 
 ## Week 13: In-Class Hackathon: GW-KV (4/6/15)
-This class gave students a chance to demonstrate all that they had learned about sockets, communication protocols, multi-threading, and data structures. The class split into small teams that worked on different features for a Key-Value store similar to memcached. We followed a Scrum agile development cycle in class, dividing up the planned features and interating on their development.
+This class gave students a chance to demonstrate all that they had learned about sockets, communication protocols, multi-threading, and data structures. The class split into small teams that worked on different features for a Key-Value store similar to memcached. We followed a Scrum agile development cycle in class, dividing up the planned features and iterating on their development.
 
-Slides and Reference Material:¬
+Slides and Reference Material:
   * [Lecture 13: GW Key-Value Store](slides/lec-13-gwkv.pdf)
   * [GW KV repo](https://github.com/gwAdvNet2015/gw-kv-store)
 
+## Week 14: In-Class Hackathon 2: GW-KV (4/13/15)
+This week we continued our work on a networked key-value store. Students finished building a simple client that could put and get requests following the memcached protocol, while others constructed the framework for a thread-pool based server.  We began implementing the parsers that would turn messages from our ASCII-based protocol into easy to use data structures. Students also experienced the joy of keeping a repository in order when fifteen different people are trying to make commits at the same time!
+
+Homework:
+  * Each group should finish their current sub-tasks so that next class we can integrate and test the full system.
