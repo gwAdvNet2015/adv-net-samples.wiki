@@ -117,3 +117,9 @@ This week we continued our work on a networked key-value store. Students finishe
 
 Homework:
   * Each group should finish their current sub-tasks so that next class we can integrate and test the full system.
+
+## Week 15: In-Class Hackathon 3: GW-KV (4/20/15)
+This week we continued our work on a networked key-value store. We began integrating different components of the system and setup a testing infrastructure with TravisCI to validate any new code added to the repository. The client development group was able to use the memcached protocol parsing group's library to successfully send requests to a real memcached server.  The server team discovered that we'd forgotten to include a hash table to actually store the data.  Oops!
+
+Homework:
+  * See the [Call for Issues](https://github.com/gwAdvNet2015/gw-kv-store/issues/48)
