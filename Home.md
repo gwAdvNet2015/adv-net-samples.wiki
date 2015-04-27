@@ -123,3 +123,6 @@ This week we continued our work on a networked key-value store. We began integra
 
 Homework:
   * See the [Call for Issues](https://github.com/gwAdvNet2015/gw-kv-store/issues/48)
+
+## Week 16: In-Class Hackathon 4: GW-KV (4/27/15)
+Work continued on our K-V server.
