@@ -125,4 +125,4 @@ Homework:
   * See the [Call for Issues](https://github.com/gwAdvNet2015/gw-kv-store/issues/48)
 
 ## Week 16: In-Class Hackathon 4: GW-KV (4/27/15)
-Work continued on our K-V server.
+We finished our [key value store](https://github.com/gwAdvNet2015/gw-kv-store) and there was much rejoicing!
